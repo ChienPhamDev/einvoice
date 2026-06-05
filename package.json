@@ -52,11 +52,11 @@
   },
   "packageManager": "pnpm@11.5.0",
   "lint-staged": {
-    "*.{ts,tsx}": [
+    "*.{js,jsx,ts,tsx}": [
       "eslint --fix",
       "prettier --write"
     ],
-    "*.{js,json,md}": [
+    "*.{md,json,yml,yaml,html}": [
       "prettier --write"
     ]
   }
